@@ -1,0 +1,5 @@
+iter_list = (["Computer", "Science", "and", "Technology"])
+print(next(iter_list))
+print(next(iter_list))
+print(next(iter_list))
+print(next(iter_list))
